@@ -11,6 +11,7 @@ You can generate and view gprof2dot callgraphs here: [gprof.jlf-hacks.com](http:
 
 ## Other profiling visualization tools
 
+  * [FlameGraph](http://www.brendangregg.com/flamegraphs.html)
   * [KCachegrind](http://kcachegrind.sourceforge.net/)
     * [pyprof2calltree](http://pypi.python.org/pypi/pyprof2calltree/)
   * [Google's gprof2dot](http://code.google.com/p/google-gprof2dot/)

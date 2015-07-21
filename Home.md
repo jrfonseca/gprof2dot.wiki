@@ -14,10 +14,7 @@ You can generate and view gprof2dot callgraphs here: [gprof.jlf-hacks.com](http:
   * [FlameGraph](http://www.brendangregg.com/flamegraphs.html)
   * [KCachegrind](http://kcachegrind.sourceforge.net/)
     * [pyprof2calltree](http://pypi.python.org/pypi/pyprof2calltree/)
-  * [Google's gprof2dot](http://code.google.com/p/google-gprof2dot/)
-  * [cgprof](http://mvertes.free.fr/cgprof/)
-    * [Tutorial on using graphviz and cgprof](http://user.cs.tu-berlin.de/~pdmef/graphviz/)
-  * [gprof filters](http://www.graphviz.org/Resources.php#generators-and-translators)
+  * [gprof filters](http://www.graphviz.org/content/resources#generators-and-translators)
   * [RunSnakeRun](http://www.vrplumber.com/programming/runsnakerun/)
 
 ## Call-graph generation tools

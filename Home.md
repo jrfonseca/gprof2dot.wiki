@@ -1,5 +1,18 @@
-
 # External resources
+
+These external resources are not maintained by gprof2dot author.
+
+## Docker image
+
+Do
+
+    docker run -d -p 5000:5000 --name dotimage xieyanbo/dotimage
+
+and use a browser to access `http://your.host.ip:5000/`
+
+See also:
+* https://hub.docker.com/r/xieyanbo/dotimage/
+* https://github.com/xyb/dotimage
 
 ## Online demo
 

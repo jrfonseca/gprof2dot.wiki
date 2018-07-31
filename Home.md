@@ -20,16 +20,16 @@ You can generate and view gprof2dot callgraphs here: [gprof.jlf-hacks.com](http:
 
 ## Other profiling tools
 
-  * [Google Performance Tools](http://code.google.com/p/google-perftools/wiki/GooglePerformanceTools)
+  * [Google Performance Tools](https://github.com/gperftools/gperftools)
 
 ## Other profiling visualization tools
 
   * [FlameGraph](http://www.brendangregg.com/flamegraphs.html)
-  * [KCachegrind](http://kcachegrind.sourceforge.net/)
-    * [pyprof2calltree](http://pypi.python.org/pypi/pyprof2calltree/)
-  * [gprof filters](http://www.graphviz.org/content/resources#generators-and-translators)
+  * [KCachegrind](https://kcachegrind.github.io/html/Home.html)
+    * [pyprof2calltree](https://pypi.org/project/pyprof2calltree/)
+  * [gprof filters](https://graphviz.gitlab.io/resources/#generators-and-translators)
   * [RunSnakeRun](http://www.vrplumber.com/programming/runsnakerun/)
 
 ## Call-graph generation tools
 
-  * [pycallgraph](http://pycallgraph.slowchop.com/) -- a call graph generator for Python programs.
+  * [pycallgraph](https://pycallgraph.readthedocs.io/en/master/) -- a call graph generator for Python programs.

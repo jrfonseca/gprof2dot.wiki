@@ -14,10 +14,6 @@ See also:
 * https://hub.docker.com/r/xieyanbo/dotimage/
 * https://github.com/xyb/dotimage
 
-## Online demo
-
-You can generate and view gprof2dot callgraphs here: [gprof.jlf-hacks.com](http://gprof.jlf-hacks.com)
-
 ## Other profiling tools
 
   * [Google Performance Tools](https://github.com/gperftools/gperftools)
